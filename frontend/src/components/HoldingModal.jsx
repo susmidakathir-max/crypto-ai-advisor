@@ -169,7 +169,6 @@ const HoldingModal = ({ isOpen, onClose, onSave, editData }) => {
                       name="symbol"
                       placeholder="Symbol (e.g. BTC)"
                       value={form.symbol}
-                      onChange={handleChange}
                       className="input-field text-sm uppercase"
                       onChange={(e) => setForm(f => ({ ...f, symbol: e.target.value.toUpperCase(), coinId: e.target.value.toLowerCase() }))}
                     />
